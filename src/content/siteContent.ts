@@ -16,6 +16,7 @@ export const SITE_CONTENT = {
     name: 'Ceylon Healthspan',
     missionTagline: 'On a mission to give time back to life.',
   },
+
   navigation: [
     { id: 'home', label: 'Home', to: '/' },
     { id: 'about', label: 'About Us', to: '/about' },
@@ -23,15 +24,18 @@ export const SITE_CONTENT = {
     { id: 'team', label: 'Team', to: '/team' },
     { id: 'contact', label: 'Contact', to: '/contact' },
   ] as NavLinkItem[],
+
   primaryCta: {
     label: 'Join the Study',
     to: '/join',
   },
+
   hero: {
     headline: 'Turn Back the Clock',
     subheadline: "Join Sri Lanka’s First Age Reversal Study.",
     locationLabel: 'Colombo, Sri Lanka',
   },
+
   heroSlides: [
     {
       id: 'turn-back-the-clock',
@@ -75,6 +79,7 @@ export const SITE_CONTENT = {
       },
     },
   ],
+
   pages: {
     about: {
       kicker: 'About Us · Colombo, Sri Lanka',
@@ -98,6 +103,7 @@ export const SITE_CONTENT = {
         },
       ],
     },
+
     benefits: {
       kicker: 'Participant Benefits · Ages 65–70',
       title: 'Comprehensive Care at No Cost',
@@ -129,6 +135,7 @@ export const SITE_CONTENT = {
         },
       ],
     },
+
     team: {
       kicker: 'Our Experts · Colombo, Sri Lanka',
       title: 'Multidisciplinary Research Team',
@@ -166,11 +173,13 @@ export const SITE_CONTENT = {
         },
       ],
     },
+
     contact: {
       kicker: 'Colombo Research Office',
       title: 'Contact Ceylon Healthspan',
       lead: 'Reach our Colombo research coordinators directly with questions about Sri Lanka’s first age reversal study or participant eligibility.',
     },
+
     join: {
       kicker: 'Study Registration · Ages 65–70',
       title: 'Join the Study',
@@ -189,6 +198,7 @@ export const SITE_CONTENT = {
       ],
     },
   },
+
   homeSections: {
     about: {
       kicker: 'About the Study',
@@ -206,6 +216,7 @@ export const SITE_CONTENT = {
         alt: 'Sunlit modern clinical longevity research studio in Colombo framed by glass walls and lush tropical greenery',
       },
     },
+
     benefits: {
       kicker: 'Participant Benefits',
       title: 'Thoughtful, Medically Guided Support',
@@ -239,6 +250,7 @@ export const SITE_CONTENT = {
         alt: 'Two healthy Sri Lankan older adults sharing fresh fruit and herbal tea on a sunlit verandah surrounded by greenery',
       },
     },
+
     experts: {
       kicker: 'Our Experts',
       title: 'Guided by Multidisciplinary Specialists',
@@ -246,6 +258,7 @@ export const SITE_CONTENT = {
         'A dedicated local and international research team overseeing participant care and clinical execution.',
       linkLabel: 'Meet the Team',
     },
+
     join: {
       kicker: 'Now Enrolling · Ages 65–70',
       title: 'Take Part in Sri Lanka’s First Age Reversal Study',
@@ -255,11 +268,13 @@ export const SITE_CONTENT = {
       secondaryLabel: 'Contact Our Office',
     },
   },
+
   contact: {
     phone: '+94 76 977 0017',
     email: 'Info@ceylonhealthspan.lk',
     address: 'Level 35, West Tower, World Trade Center, Colombo 01, Sri Lanka',
   },
+
   footer: {
     copyright: `© ${new Date().getFullYear()} Ceylon Healthspan. All rights reserved.`,
   },
