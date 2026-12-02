@@ -7,15 +7,14 @@ import { defineConfig } from 'vite';
 
 export default defineConfig(() => {
   return {
-    // GitHub Pages repository deployment path
+    // Required for GitHub Pages repository hosting
     base: '/Anjelo-Web/',
 
     plugins: [
       react(),
       tailwindcss(),
 
-      // Copy unbundled assets into dist so they remain accessible
-      // in production builds.
+      // Preserve Google AI Studio generated assets
       {
         name: 'copy-unbundled-src-assets',
         apply: 'build',
@@ -45,10 +44,8 @@ export default defineConfig(() => {
     },
 
     server: {
-      // Preserve Google AI Studio HMR configuration
       hmr: process.env.DISABLE_HMR !== 'true',
 
-      // Disable file watching when editing in AI Studio
       watch:
         process.env.DISABLE_HMR === 'true'
           ? null
