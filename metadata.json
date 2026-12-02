@@ -1,0 +1,6 @@
+{
+  "name": "Ceylon Healthspan",
+  "description": "Ceylon Healthspan — On a mission to give time back to life. Sri Lanka's first age reversal clinical research study.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
