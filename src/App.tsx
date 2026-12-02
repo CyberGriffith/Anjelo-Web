@@ -1,6 +1,6 @@
 import { useEffect } from 'react';
 import {
-  BrowserRouter,
+  HashRouter,
   Navigate,
   Route,
   Routes,
@@ -40,7 +40,7 @@ function RouteSynchronizer() {
 export default function App() {
   return (
     <MotionConfig reducedMotion="user">
-      <BrowserRouter>
+      <HashRouter>
         <RouteSynchronizer />
         <div className="relative flex min-h-[100dvh] w-full flex-col overflow-x-clip">
           <OrganicWavesBackdrop />
@@ -60,7 +60,7 @@ export default function App() {
 
           <Footer />
         </div>
-      </BrowserRouter>
+      </HashRouter>
     </MotionConfig>
   );
 }

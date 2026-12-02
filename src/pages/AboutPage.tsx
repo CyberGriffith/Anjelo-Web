@@ -5,6 +5,13 @@ import { ArrowRight } from 'lucide-react';
 import { Button } from '../components/ui/Button';
 import { LiquidGlassSurface } from '../components/ui/LiquidGlassSurface';
 import { SITE_CONTENT } from '../content/siteContent';
+import aboutHeroScienceImg from '../assets/images/about_hero_science_1796190977041.jpg';
+import aboutClinicalResearchImg from '../assets/images/about_clinical_research_1796183463826.jpg';
+import aboutHealthyAgeingImg from '../assets/images/about_healthy_ageing_1796190989541.jpg';
+import approachNutritionImg from '../assets/images/approach_nutrition_1796190980876.jpg';
+import approachExerciseImg from '../assets/images/approach_exercise_1796191111025.jpg';
+import approachPsychologicalImg from '../assets/images/approach_psychological_1796191112761.jpg';
+import aboutRecruitmentCtaImg from '../assets/images/about_recruitment_cta_1796191112957.jpg';
 
 const EASE_OUT_EXPO: [number, number, number, number] = [0.16, 1, 0.3, 1];
 const EASE_EDITORIAL: [number, number, number, number] = [0.22, 1, 0.36, 1];
@@ -39,18 +46,18 @@ const ABOUT_HERO = {
     'Medical & ethical oversight',
   ],
   image: {
-    src: '/src/assets/images/about_hero_science_1796190977041.jpg',
+    src: aboutHeroScienceImg,
     alt: 'A Sri Lankan clinical researcher examining biological study glassware inside a sunlit, glass-walled longevity research laboratory overlooking tropical greenery in Colombo',
   },
 } as const;
 
 const STUDY_EDITORIAL_IMAGES = {
   clinical: {
-    src: '/src/assets/images/about_clinical_research_1796183463826.jpg',
+    src: aboutClinicalResearchImg,
     alt: 'Sunlit modern clinical longevity research studio in Colombo framed by glass walls and lush tropical greenery',
   },
   ageing: {
-    src: '/src/assets/images/about_healthy_ageing_1796190989541.jpg',
+    src: aboutHealthyAgeingImg,
     alt: 'Two healthy Sri Lankan older adults sharing warm conversation over morning tea on a sunlit architectural verandah',
   },
 } as const;
@@ -63,7 +70,7 @@ const APPROACH_PILLARS: ApproachPillar[] = [
       'Tailored dietary plans crafted by nutritional specialists around each participant’s needs, supporting everyday energy and long-term biological healthspan.',
     focusLine: 'Individualized dietary plans · Specialist nutrition guidance',
     image: {
-      src: '/src/assets/images/approach_nutrition_1796190980876.jpg',
+      src: approachNutritionImg,
       alt: 'A Sri Lankan nutritionist reviewing a personalized dietary plan alongside fresh local fruits, leafy greens, whole grains, and herbal tea',
       objectPosition: 'object-center',
     },
@@ -75,7 +82,7 @@ const APPROACH_PILLARS: ApproachPillar[] = [
       'Structured physical activity regimens designed for older adults aged 65 to 70, focused on sustaining strength, mobility, and physical vitality across the year.',
     focusLine: 'Strength & mobility · Guided physical regimens',
     image: {
-      src: '/src/assets/images/approach_exercise_1796191111025.jpg',
+      src: approachExerciseImg,
       alt: 'Older Sri Lankan adults performing gentle guided strength and mobility movements together on a bright terrace overlooking tropical greenery',
       objectPosition: 'object-[50%_24%]',
     },
@@ -87,7 +94,7 @@ const APPROACH_PILLARS: ApproachPillar[] = [
       'Dedicated lifestyle and psychological support developed to nurture memory, cognitive clarity, and emotional well-being throughout the study.',
     focusLine: 'Memory & cognitive well-being · Compassionate specialist care',
     image: {
-      src: '/src/assets/images/approach_psychological_1796191112761.jpg',
+      src: approachPsychologicalImg,
       alt: 'A Sri Lankan psychologist in a calm, sunlit consultation room having an attentive conversation with a smiling older Sri Lankan participant',
       objectPosition: 'object-[50%_22%]',
     },
@@ -131,7 +138,7 @@ const RECRUITMENT_CTA = {
   supportingText:
     'Join Sri Lanka’s first year-long clinical age reversal study—free of charge, with multidisciplinary medical oversight and financial rewards.',
   image: {
-    src: '/src/assets/images/about_recruitment_cta_1796191112957.jpg',
+    src: aboutRecruitmentCtaImg,
     alt: 'A joyful Sri Lankan couple in their late sixties walking together along a sunlit botanical pathway beside a modern glass pavilion in Colombo',
   },
 } as const;

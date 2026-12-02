@@ -5,6 +5,13 @@ import { ArrowRight, ChevronDown } from 'lucide-react';
 import { Button } from '../components/ui/Button';
 import { LiquidGlassSurface } from '../components/ui/LiquidGlassSurface';
 import { SITE_CONTENT } from '../content/siteContent';
+import benefitsHeroActiveImg from '../assets/images/benefits_hero_active_1796196178410.jpg';
+import benefitsPhysicalStrengthImg from '../assets/images/benefits_physical_strength_1796196179616.jpg';
+import benefitsMemoryCognitionImg from '../assets/images/benefits_memory_cognition_1796196182007.jpg';
+import benefitsNutritionBentoImg from '../assets/images/benefits_nutrition_bento_1796196183318.jpg';
+import benefitsMobilityBentoImg from '../assets/images/benefits_mobility_bento_1796196184037.jpg';
+import benefitsPsychologicalBentoImg from '../assets/images/benefits_psychological_bento_1796196184074.jpg';
+import benefitsHealthyLivingImg from '../assets/images/benefits_healthy_living_1796183464740.jpg';
 
 const EASE_OUT_EXPO: [number, number, number, number] = [0.16, 1, 0.3, 1];
 const EASE_EDITORIAL: [number, number, number, number] = [0.22, 1, 0.36, 1];
@@ -42,7 +49,7 @@ const BENEFITS_HERO = {
     'Financial rewards included',
   ],
   image: {
-    src: '/src/assets/images/benefits_hero_active_1796196178410.jpg',
+    src: benefitsHeroActiveImg,
     alt: 'Vibrant Sri Lankan older adults smiling and walking together along a sunlit coastal promenade in Colombo',
   },
 } as const;
@@ -59,7 +66,7 @@ const BENEFIT_TILES: BenefitTile[] = [
     oversightNote: 'Medically monitored · Tailored for ages 65–70',
     layoutClass: 'lg:col-span-7',
     image: {
-      src: '/src/assets/images/benefits_physical_strength_1796196179616.jpg',
+      src: benefitsPhysicalStrengthImg,
       alt: 'An older Sri Lankan adult performing gentle guided resistance exercises with a specialist inside a bright glass wellness studio',
       objectPosition: 'object-[50%_26%]',
     },
@@ -75,7 +82,7 @@ const BENEFIT_TILES: BenefitTile[] = [
     oversightNote: 'Strength, memory & vitality focus · Year-long monitoring',
     layoutClass: 'lg:col-span-5',
     image: {
-      src: '/src/assets/images/benefits_memory_cognition_1796196182007.jpg',
+      src: benefitsMemoryCognitionImg,
       alt: 'A smiling older Sri Lankan woman engaged in a calm cognitive activity with wooden chess pieces and a notebook on a sunlit veranda',
       objectPosition: 'object-[52%_24%]',
     },
@@ -91,7 +98,7 @@ const BENEFIT_TILES: BenefitTile[] = [
     oversightNote: 'Guided by a dedicated nutritionist · Individualized plans',
     layoutClass: 'lg:col-span-5',
     image: {
-      src: '/src/assets/images/benefits_nutrition_bento_1796196183318.jpg',
+      src: benefitsNutritionBentoImg,
       alt: 'An older Sri Lankan couple preparing fresh local fruits, leafy greens, wholesome red rice, and herbal tea in a sunlit kitchen',
       objectPosition: 'object-[50%_26%]',
     },
@@ -107,7 +114,7 @@ const BENEFIT_TILES: BenefitTile[] = [
     oversightNote: 'Adapted to each participant · Ongoing clinical guidance',
     layoutClass: 'lg:col-span-7',
     image: {
-      src: '/src/assets/images/benefits_mobility_bento_1796196184037.jpg',
+      src: benefitsMobilityBentoImg,
       alt: 'Two healthy Sri Lankan older adults practicing gentle outdoor balance and mobility stretches beside calm waters and palm trees',
       objectPosition: 'object-[50%_26%]',
     },
@@ -124,7 +131,7 @@ const BENEFIT_TILES: BenefitTile[] = [
     layoutClass: 'lg:col-span-12',
     captionWidthClass: 'lg:max-w-[35rem]',
     image: {
-      src: '/src/assets/images/benefits_psychological_bento_1796196184074.jpg',
+      src: benefitsPsychologicalBentoImg,
       alt: 'A compassionate Sri Lankan specialist in a sunlit consultation room sharing a calm wellbeing conversation with a smiling older adult',
       objectPosition: 'object-[50%_28%]',
     },
@@ -164,7 +171,7 @@ const RECRUITMENT_BANNER = {
   supportingText:
     'Join Sri Lanka’s first year-long clinical age reversal study with multidisciplinary oversight and financial rewards.',
   image: {
-    src: '/src/assets/images/benefits_healthy_living_1796183464740.jpg',
+    src: benefitsHealthyLivingImg,
     alt: 'Two healthy Sri Lankan older adults sharing fresh fruit and herbal tea on a sunlit verandah surrounded by greenery',
   },
 } as const;

@@ -1,75 +1,30 @@
-import { defineConfig } from 'vite';
+import tailwindcss from '@tailwindcss/vite';
 import react from '@vitejs/plugin-react';
 import path from 'node:path';
-import fs from 'node:fs';
+import { defineConfig } from 'vite';
 
-export default defineConfig({
-  plugins: [
-    react(),
+export default defineConfig(({ command, isPreview }) => {
+  const isGitHubPagesBuild = command === 'build' || Boolean(isPreview);
 
-    {
-      name: 'fix-image-paths',
-      enforce: 'pre',
-
-      transform(code, id) {
-        if (
-          id.includes('/src/') &&
-          /\.(tsx?|jsx?)$/.test(id)
-        ) {
-          return code.replace(
-            /\/src\/assets\/images\//g,
-            '/Anjelo-Web/src/assets/images/'
-          );
-        }
+  return {
+    base: isGitHubPagesBuild ? '/Anjelo-Web/' : '/',
+    plugins: [react(), tailwindcss()],
+    resolve: {
+      alias: {
+        '@': path.resolve(__dirname, '.'),
       },
     },
-
-    {
-      name: 'copy-image-assets',
-      apply: 'build',
-
-      closeBundle() {
-        const source = path.resolve(
-          process.cwd(),
-          'src/assets/images'
-        );
-
-        const destination = path.resolve(
-          process.cwd(),
-          'dist/src/assets/images'
-        );
-
-        if (fs.existsSync(source)) {
-          fs.mkdirSync(destination, {
-            recursive: true,
-          });
-
-          fs.cpSync(source, destination, {
-            recursive: true,
-          });
-
-          console.log('Image assets copied successfully.');
-        }
-      },
+    build: {
+      outDir: 'dist',
+      assetsDir: 'assets',
+      emptyOutDir: true,
     },
-  ],
-
-  base: '/Anjelo-Web/',
-
-  resolve: {
-    alias: {
-      '@': path.resolve(process.cwd(), 'src'),
+    server: {
+      host: '0.0.0.0',
+      port: 3000,
+      // HMR is disabled in AI Studio via DISABLE_HMR env var.
+      hmr: process.env.DISABLE_HMR !== 'true',
+      watch: process.env.DISABLE_HMR === 'true' ? null : {},
     },
-  },
-
-  build: {
-    outDir: 'dist',
-    assetsDir: 'assets',
-    emptyOutDir: true,
-  },
-
-  server: {
-    host: '0.0.0.0',
-    port: 3000,
-  },
+  };
 });

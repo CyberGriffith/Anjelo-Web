@@ -1,3 +1,8 @@
+import heroCeylonHealthspanImg from '../assets/images/hero_ceylon_healthspan_1796180058954.jpg';
+import heroStrengthVitalityImg from '../assets/images/hero_strength_vitality_1796184679807.jpg';
+import heroPersonalizedCareImg from '../assets/images/hero_personalized_care_1796184676877.jpg';
+import aboutClinicalResearchImg from '../assets/images/about_clinical_research_1796183463826.jpg';
+import benefitsHealthyLivingImg from '../assets/images/benefits_healthy_living_1796183464740.jpg';
 
 export type SectionKey = 'home' | 'about' | 'benefits' | 'team' | 'contact';
 
@@ -6,10 +11,6 @@ export interface NavLinkItem {
   label: string;
   to: string;
 }
-
-// Automatically adds the GitHub Pages base path to image URLs.
-const imageAsset = (filename: string): string =>
-  `${import.meta.env.BASE_URL}src/assets/images/${filename}`;
 
 export const SITE_CONTENT = {
   brand: {
@@ -45,7 +46,7 @@ export const SITE_CONTENT = {
         'A groundbreaking scientific study helping Sri Lankans enhance strength, memory and vitality through personalized nutrition, exercise and psychological care.',
       highlight: 'Completely free, with financial rewards for participants.',
       image: {
-        src: imageAsset('hero_ceylon_healthspan_1796180058954.jpg'),
+        src: heroCeylonHealthspanImg,
         alt: 'A joyful Sri Lankan couple in their late sixties sharing a sunlit morning together in a serene modern pavilion surrounded by tropical greenery',
         objectPosition: 'object-[58%_26%]',
       },
@@ -59,7 +60,7 @@ export const SITE_CONTENT = {
         'Discover a personalized approach to healthy ageing through exercise, nutrition and lifestyle programmes designed to support physical and cognitive health.',
       highlight: 'A year-long scientific research programme.',
       image: {
-        src: imageAsset('hero_strength_vitality_1796184679807.jpg'),
+        src: heroStrengthVitalityImg,
         alt: 'An active, smiling Sri Lankan couple in their late sixties enjoying a sunlit morning walk along a botanical garden pathway beside a glass pavilion',
         objectPosition: 'object-[56%_22%]',
       },
@@ -73,7 +74,7 @@ export const SITE_CONTENT = {
         'Our multidisciplinary team brings together expertise in physical health, nutrition and psychological care to support participants throughout their research journey.',
       highlight: 'Personalized care from a multidisciplinary team.',
       image: {
-        src: imageAsset('hero_personalized_care_1796184676877.jpg'),
+        src: heroPersonalizedCareImg,
         alt: 'A warm Sri Lankan physician offering attentive one-on-one healthcare guidance to a smiling older Sri Lankan adult in a bright modern consultation pavilion',
         objectPosition: 'object-[58%_24%]',
       },
@@ -212,7 +213,7 @@ export const SITE_CONTENT = {
       ],
       ctaLabel: 'Explore More',
       image: {
-        src: imageAsset('about_clinical_research_1796183463826.jpg'),
+        src: aboutClinicalResearchImg,
         alt: 'Sunlit modern clinical longevity research studio in Colombo framed by glass walls and lush tropical greenery',
       },
     },
@@ -246,7 +247,7 @@ export const SITE_CONTENT = {
         },
       ],
       image: {
-        src: imageAsset('benefits_healthy_living_1796183464740.jpg'),
+        src: benefitsHealthyLivingImg,
         alt: 'Two healthy Sri Lankan older adults sharing fresh fruit and herbal tea on a sunlit verandah surrounded by greenery',
       },
     },

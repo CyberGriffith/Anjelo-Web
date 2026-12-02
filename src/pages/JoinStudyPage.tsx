@@ -11,6 +11,10 @@ import {
 } from 'lucide-react';
 import { LiquidGlassSurface } from '../components/ui/LiquidGlassSurface';
 import { SITE_CONTENT } from '../content/siteContent';
+import joinHeroSeniorsImg from '../assets/images/join_hero_seniors_1796201431634.jpg';
+import joinStudyOverviewImg from '../assets/images/join_study_overview_1796201432704.jpg';
+import joinParticipationCareImg from '../assets/images/join_participation_care_1796201483788.jpg';
+import joinCoordinatorSupportImg from '../assets/images/join_coordinator_support_1796201484840.jpg';
 
 const EASE_OUT_EXPO: [number, number, number, number] = [0.16, 1, 0.3, 1];
 const EASE_EDITORIAL: [number, number, number, number] = [0.22, 1, 0.36, 1];
@@ -33,7 +37,7 @@ const JOIN_HERO = {
     'Financial rewards included',
   ],
   image: {
-    src: '/src/assets/images/join_hero_seniors_1796201431634.jpg',
+    src: joinHeroSeniorsImg,
     alt: 'A joyful Sri Lankan couple in their late sixties smiling together in crisp white and soft coastal blue linen beside bright modern architecture',
   },
 } as const;
@@ -52,7 +56,7 @@ const STUDY_OVERVIEW = {
     { label: 'Participant Support', value: 'Financial rewards included' },
   ],
   image: {
-    src: '/src/assets/images/join_study_overview_1796201432704.jpg',
+    src: joinStudyOverviewImg,
     alt: 'An older Sri Lankan couple enjoying a relaxed, smiling conversation with a friendly Sri Lankan doctor over tea in a sunlit glass pavilion',
   },
 } as const;
@@ -83,7 +87,7 @@ const PARTICIPATION_REQUIREMENTS = {
     },
   ],
   image: {
-    src: '/src/assets/images/join_participation_care_1796201483788.jpg',
+    src: joinParticipationCareImg,
     alt: 'A smiling older Sri Lankan couple walking comfortably hand-in-hand along a sunlit tropical garden path',
   },
 } as const;
@@ -118,7 +122,7 @@ const CONTACT_ASSISTANCE = {
   description:
     'If you or a family member have questions—or would like friendly help completing the screening form—our Colombo research coordinators are happy to assist by phone, WhatsApp, or email.',
   image: {
-    src: '/src/assets/images/join_coordinator_support_1796201484840.jpg',
+    src: joinCoordinatorSupportImg,
     alt: 'A kind Sri Lankan research coordinator walking through printed study information with a smiling older Sri Lankan woman in a bright reception lounge',
   },
 } as const;
