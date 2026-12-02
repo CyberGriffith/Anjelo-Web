@@ -32,6 +32,9 @@ export const SITE_CONTENT = {
       id: 'turn-back-the-clock',
       headline: 'Turn Back the Clock',
       subheadline: "Join Sri Lanka’s First Age Reversal Study.",
+      description:
+        'A groundbreaking scientific study helping Sri Lankans enhance strength, memory and vitality through personalized nutrition, exercise and psychological care.',
+      highlight: 'Completely free, with financial rewards for participants.',
       image: {
         src: '/src/assets/images/hero_ceylon_healthspan_1796180058954.jpg',
         alt: 'A joyful Sri Lankan couple in their late sixties sharing a sunlit morning together in a serene modern pavilion surrounded by tropical greenery',
@@ -43,6 +46,9 @@ export const SITE_CONTENT = {
       headline: 'Strength, Memory and Vitality',
       subheadline:
         'Scientifically measuring and enhancing biological healthspan.',
+      description:
+        'Discover a personalized approach to healthy ageing through exercise, nutrition and lifestyle programmes designed to support physical and cognitive health.',
+      highlight: 'A year-long scientific research programme.',
       image: {
         src: '/src/assets/images/hero_strength_vitality_1796184679807.jpg',
         alt: 'An active, smiling Sri Lankan couple in their late sixties enjoying a sunlit morning walk along a botanical garden pathway beside a glass pavilion',
@@ -54,6 +60,9 @@ export const SITE_CONTENT = {
       headline: 'Personalized Care',
       subheadline:
         'Tailored nutrition, exercise and psychological guidance.',
+      description:
+        'Our multidisciplinary team brings together expertise in physical health, nutrition and psychological care to support participants throughout their research journey.',
+      highlight: 'Personalized care from a multidisciplinary team.',
       image: {
         src: '/src/assets/images/hero_personalized_care_1796184676877.jpg',
         alt: 'A warm Sri Lankan physician offering attentive one-on-one healthcare guidance to a smiling older Sri Lankan adult in a bright modern consultation pavilion',

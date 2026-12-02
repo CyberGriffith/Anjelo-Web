@@ -171,6 +171,20 @@ export function FloatingNavbar({ logoSrc }: FloatingNavbarProps) {
                 transition={{ duration: 0.2, ease: [0.16, 1, 0.3, 1] }}
                 className="mt-3 lg:hidden liquid-glass-panel rounded-[1.75rem] p-4 sm:p-5 max-h-[calc(100dvh-5.5rem)] overflow-y-auto"
               >
+                <div className="mb-3 border-b border-ink-primary/8 px-2 pb-3.5">
+                  <Link
+                    to="/"
+                    onClick={() => setMobileMenuOpen(false)}
+                    className="inline-flex min-h-[44px] items-center rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ocean/60"
+                    aria-label={`${SITE_CONTENT.brand.name} — Home`}
+                  >
+                    <CeylonHealthspanLogo
+                      logoSrc={logoSrc}
+                      imgClassName="!w-[136px] sm:!w-[148px]"
+                    />
+                  </Link>
+                </div>
+
                 <nav aria-label="Mobile" className="flex flex-col gap-1">
                   {SITE_CONTENT.navigation.map((item) => {
                     const isActive = isRouteActive(item.to);
