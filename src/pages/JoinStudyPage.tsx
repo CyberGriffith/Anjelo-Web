@@ -230,7 +230,7 @@ function ScreeningCtaLink({
       href={OFFICIAL_SCREENING_FORM_URL}
       target="_blank"
       rel="noopener noreferrer"
-      className={`group inline-flex min-h-[54px] items-center justify-center gap-2.5 rounded-full bg-ocean px-7 sm:px-8 text-[16px] font-medium tracking-[-0.01em] text-white shadow-[0_14px_30px_-10px_rgba(12,78,110,0.44)] transition-all duration-200 ease-[cubic-bezier(0.16,1,0.3,1)] hover:bg-ocean-hover hover:-translate-y-[1px] active:scale-[0.985] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ocean focus-visible:ring-offset-3 focus-visible:ring-offset-canvas ${
+      className={`group inline-flex min-h-[54px] items-center justify-center gap-2.5 rounded-full bg-[#008579] px-7 sm:px-8 text-[16px] font-medium tracking-[-0.01em] text-[#FFFFFF] shadow-[0_10px_24px_-6px_rgba(0,133,121,0.15)] transition-all duration-200 ease-[cubic-bezier(0.16,1,0.3,1)] hover:bg-[#006F65] hover:shadow-[0_12px_28px_-6px_rgba(0,133,121,0.15)] hover:-translate-y-[1px] active:bg-[#005C54] active:scale-[0.985] focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-[rgba(0,133,121,0.30)] focus-visible:ring-offset-2 focus-visible:ring-offset-canvas ${
         fullWidthOnMobile ? 'w-full sm:w-auto' : ''
       }`}
     >
